@@ -1,0 +1,91 @@
+body{
+    background-color: #513030;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+h1{
+    text-align: center;
+    color: rgb(241, 207, 137);
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h1:hover{
+    color: rgb(117, 97, 80);
+}
+nav{
+    background-color:  rgb(241, 207, 137);
+    border-radius: 20px;
+    text-align: center;
+}
+nav ul{
+   list-style: none;
+}
+nav ul li{
+    display: inline-block;
+}
+nav ul li a{
+    color: rgb(255, 13, 0);
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+}
+nav ul li a:hover{
+color: #09da14;    
+}
+
+main{
+    background-color: rgb(241, 207, 137);
+    box-shadow: 10px 6px 22px 0px  ;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+main h2{
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+main div{ 
+    grid-template-columns: 75%, 25%;
+}
+
+main div section{
+    grid-column: 1 / 2;
+}
+ 
+main div aside{
+    grid-column: 2 / 3;
+}
+main p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main:hover{
+    transform: translatey(-5px);
+}
+
+footer{
+    background-color: rgb(241, 207, 137);
+    box-shadow: 8px 5px 10px 0px  ;
+    padding: 10px;
+    border-radius: 15px;
+}
+footer h3{
+     text-align: center;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+footer ul{
+    list-style: none;
+}
+footer ul li{ 
+    display: inline-block;
+    padding: 30px;
+}
+
+footer ul li p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer:hover{ 
+       transform: translatey(-5px);
+}
+
